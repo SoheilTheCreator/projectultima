@@ -1,0 +1,184 @@
+[
+  {
+    "tab": "انبارداری و مدیریت کالا",
+    "items": [
+      {
+        "name": "ثبت محصول",
+        "link": "/dashboard/inventory/create",
+        "icon": "Boxes",
+        "children": []
+      },
+      {
+        "name": "لیست محصولات",
+        "link": "/dashboard/inventory/view",
+        "icon": "Boxes",
+        "children": []
+      },
+      {
+        "name": "مدیریت موجودی",
+        "link": "/dashboard/inventory/update/stock",
+        "icon": "ReceiptText",
+        "children": []
+      },
+      {
+        "name": "مدیریت قیمت",
+        "link": "/dashboard/inventory/update/prices",
+        "icon": "Settings",
+        "children": []
+      }
+    ]
+  },
+  {
+    "tab": "حسابداری و تراکنش های مالی",
+    "items": [
+      {
+        "name": "ثبت فاکتور",
+        "link": "/dashboard/invoices/create",
+        "icon": "ReceiptText",
+        "children": []
+      },
+      {
+        "name": "لیست فاکتورها",
+        "link": "/dashboard/invoices/",
+        "icon": "ReceiptText",
+        "children": []
+      },
+      {
+        "name": "حساب‌های بانکی",
+        "link": "/dashboard/banking/create",
+        "icon": "LayoutDashboard",
+        "children": []
+      },
+      {
+        "name": "ثبت تراکنش مالی",
+        "link": "/dashboard/banking/transactions/create/",
+        "icon": "ReceiptText",
+        "children": []
+      },
+      {
+        "name": "گزارش تراکنش های مالی",
+        "link": "/dashboard/banking/transactions/",
+        "icon": "Users",
+        "children": []
+      },
+      {
+        "name": "گزارش‌های مالی",
+        "link": "/dashboard/accounting/reports",
+        "icon": "Settings",
+        "children": []
+      }
+    ]
+  },
+  {
+    "tab": "مشتری‌ها",
+    "items": [
+      {
+        "name": "ثبت مشتری",
+        "link": "/dashboard/crm/create",
+        "icon": "Users",
+        "children": []
+      },
+      {
+        "name": "لیست مشتری‌ها",
+        "link": "/dashboard/crm",
+        "icon": "Users",
+        "children": []
+      },
+      {
+        "name": "یادداشت‌ها",
+        "link": "/dashboard/crm/notes",
+        "icon": "ReceiptText",
+        "children": []
+      },
+      {
+        "name": "پایپ‌لاین",
+        "link": "/dashboard/crm/pipeline",
+        "icon": "LayoutDashboard",
+        "children": []
+      },
+      {
+        "name": "پیگیری‌ها",
+        "link": "/dashboard/crm/follow-ups",
+        "icon": "Settings",
+        "children": []
+      }
+    ]
+  },
+  {
+    "tab": "مدیریت محتوا",
+    "items": [
+      {
+        "name": "صفحات سایت",
+        "link": "/dashboard/content/pages",
+        "icon": "LayoutDashboard",
+        "children": []
+      },
+      {
+        "name": "بخش‌های صفحه اصلی",
+        "link": "/dashboard/content/homepage",
+        "icon": "LayoutDashboard",
+        "children": []
+      },
+      {
+        "name": "پست‌های وبلاگ",
+        "link": "/dashboard/content/blog/posts",
+        "icon": "ReceiptText",
+        "children": []
+      },
+      {
+        "name": "دسته‌بندی وبلاگ",
+        "link": "/dashboard/content/blog/categories",
+        "icon": "Boxes",
+        "children": []
+      },
+      {
+        "name": "کتابخانه رسانه",
+        "link": "/dashboard/content/media",
+        "icon": "Boxes",
+        "children": []
+      },
+      {
+        "name": "تنظیمات سئو",
+        "link": "/dashboard/content/seo",
+        "icon": "Settings",
+        "children": []
+      }
+    ]
+  },
+  {
+    "tab": "ادمین",
+    "items": [
+      {
+        "name": "مدیریت ادمین ها ",
+        "link": "/dashboard/admin/",
+        "icon": "Users",
+        "children": []
+      }
+      
+    ]
+  },
+  {
+    "tab": "سیستم",
+    "items": [
+      {
+        "name": "اطلاعات حساب",
+        "link": "/dashboard/system/account",
+        "icon": "Settings",
+        "children": []
+      },
+      {
+        "name": "تماس با ما",
+        "link": "/dashboard/system/contact",
+        "icon": "Users",
+        "children": []
+      },
+      
+      {
+        "name": "مدیریت رابط کاربری",
+        "link": "/dashboard/system/theme",
+        "icon": "LayoutDashboard",
+        "children": []
+      }
+    ]
+  }
+]

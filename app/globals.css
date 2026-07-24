@@ -1,26 +1,182 @@
 @import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ==========================================================================
+   LOCAL FONT GEOMETRY REGISTRY (public/Fonts/)
+   ========================================================================== */
+@font-face {
+  font-family: 'Yekan';
+  src: url('/Fonts/Yekan.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
 }
+
+@font-face {
+  font-family: 'B_Titr';
+  src: url('/Fonts/B_Titr.ttf') format('truetype');
+  font-weight: bold;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Far_Khodkar';
+  src: url('/Fonts/Far_Khodkar.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Iranian_Sans';
+  src: url('/Fonts/Iranian_Sans.ttf') format('truetype');
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+@custom-variant dark (&:is(.dark *));
 
 @theme inline {
+  /* ==========================================================================
+     SHADCN CORE & RADIUS MATH LAYER
+     ========================================================================== */
+  --radius: var(--ult-radius);
+  
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  
+  /* Layout context assignments */
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar: var(--sidebar);
+  
+  --color-chart-5: var(--chart-5);
+  --color-chart-4: var(--chart-4);
+  --color-chart-3: var(--chart-3);
+  --color-chart-2: var(--chart-2);
+  --color-chart-1: var(--chart-1);
+  
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+
+  /* ==========================================================================
+     PROJECT: ULTIMA DATABASE THEME TOKENS
+     ========================================================================== */
+  --color-ult-bg: var(--ult-background);
+  --color-ult-header: var(--ult-header-bg);
+  --color-ult-card: var(--ult-card-bg);
+  
+  --color-ult-border: var(--ult-border);
+  --color-ult-border-light: var(--ult-border-light);
+  
+  --color-ult-text-primary: var(--ult-text-primary);
+  --color-ult-text-secondary: var(--ult-text-secondary);
+  --color-ult-text-muted: var(--ult-text-muted);
+  
+  --color-ult-brand: var(--ult-primary);
+  --color-ult-brand-light: var(--ult-primary-light);
+  --color-ult-brand-dark: var(--ult-primary-dark);
+  --color-ult-brand-bg: var(--ult-primary-bg);
+  --color-ult-brand-hover: var(--ult-primary-bg-hover);
+  
+  --color-ult-success: var(--ult-success);
+  --color-ult-success-bg: var(--ult-success-bg);
+  --color-ult-warning: var(--ult-warning);
+  --color-ult-warning-bg: var(--ult-warning-bg);
+  --color-ult-error: var(--ult-error);
+  --color-ult-error-bg: var(--ult-error-bg);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+/* ==========================================================================
+   DEFAULT BASELINE ROOT VALUES
+   ========================================================================== */
+:root {
+  /* Dynamic font handles initialized to an empty fallback channel */
+  --ult-font: '';
+  --ult-font-heading: '';
+
+  --background: #140a0a;
+  --foreground: #ffffff;
+  --card: #1f0f0f;
+  --card-foreground: #ffffff;
+  --border: rgba(190, 18, 60, 0.2);
+
+  --ult-radius: 0.5rem; 
+  
+  --ult-background: #140a0a;
+  --ult-header-bg: #180d0d;
+  --ult-card-bg: #1f0f0f;
+  
+  --ult-border: rgba(190, 18, 60, 0.3);
+  --ult-border-light: rgba(190, 18, 60, 0.2);
+  
+  --ult-text-primary: #ffffff;
+  --ult-text-secondary: #cbd5e1;
+  --ult-text-muted: #94a3b8;
+  
+  --ult-primary: #f43f5e;
+  --ult-primary-light: #fb7185;
+  --ult-primary-dark: #e11d48;
+  --ult-primary-bg: rgba(244, 63, 94, 0.15);
+  --ult-primary-bg-hover: rgba(244, 63, 94, 0.25);
+  
+  --ult-success: #34d399;
+  --ult-success-bg: rgba(52, 211, 153, 0.15);
+  --ult-warning: #fbbf24;
+  --ult-warning-bg: rgba(251, 191, 36, 0.15);
+  --ult-error: #f87171;
+  --ult-error-bg: rgba(248, 113, 113, 0.15);
+}
+
+/* ==========================================================================
+   CRITICAL GLOBAL TYPOGRAPHY OVERRIDES
+   ========================================================================== */
+@layer base {
+  * {
+    @apply border-ult-border-light outline-ring/50;
+  }
+
+  /* This forces the engine to check if --ult-font contains a value.
+    If your theme leaves it blank or passes an invalid string, the engine immediately 
+    reverts to 'Yekan' everywhere, breaking native browser resets on input components.
+  */
+  html, body, input, select, textarea, button, span, p, div {
+    font-family: var(--ult-font, 'Yekan'), 'Yekan', sans-serif !important;
+  }
+
+  /* Target headers explicitly but allow them to fallback to Yekan if heading isn't specified */
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--ult-font-heading, 'B_Titr'), var(--ult-font, 'Yekan'), 'Yekan', sans-serif !important;
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
-}

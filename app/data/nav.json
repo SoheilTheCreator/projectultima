@@ -1,0 +1,9 @@
+{
+  "links": [
+    { "id": 1, "label": "خانه", "href": "/" },
+    { "id": 2, "label": "محصولات", "href": "/products" },
+    { "id": 3, "label": "درباره ما", "href": "/about" },
+    { "id": 4, "label": "تماس با ما", "href": "/contact" },
+    { "id": 5, "label": "بلاگ", "href": "/blog" }
+  ]
+}
